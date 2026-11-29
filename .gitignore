@@ -1,0 +1,24 @@
+# İndirilen belediye PDF'leri (fetch.py yeniden indirir)
+cache/
+# PDF'lerin okunur adlı kopyaları (organize.py yeniden üretir)
+kararlar/
+
+# Betiklerin ürettiği veri (fetch.py → recovered.py → parse.py)
+data/records.json
+data/texts.json
+data/rows.json
+data/gaps.json
+data/recovered/records.json
+data/recovered/texts.json
+data/recovered/references.json
+data/recovered/known.json
+
+# Bakanlığın plan arşivi: büyük PDF'ler, kaynağından indirilebilir (README'ye bakın)
+data/recovered/plan-2021-03-08/*.pdf
+
+# build.py çıktıları
+tuzla-meclis-kararlari.html
+tuzla-meclis-kararlari-tarayici.html
+
+__pycache__/
+*.pyc
