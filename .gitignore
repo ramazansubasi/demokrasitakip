@@ -22,3 +22,6 @@ tuzla-meclis-kararlari-tarayici.html
 
 __pycache__/
 *.pyc
+
+# GitHub Pages yayın klasörü (iş akışı üretir)
+_site/

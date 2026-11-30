@@ -28,6 +28,16 @@ python build.py       # template.html'den iki sayfa üretir
 - `tuzla-meclis-kararlari.html`: claude.ai Artifact olarak yayımlanan sürüm (doctype/charset'i yayın platformu ekler).
 - `kararlar/kararlar-listesi.csv`: Excel'de açılan karar listesi (`;` ayraçlı, UTF-8).
 
+## Yayın (GitHub Pages)
+
+`.github/workflows/pages.yml` her gün 03:00 UTC'de (06:00 Türkiye), `main`'e her gönderimde ve Actions sekmesinden elle çalıştırıldığında veri hattını (fetch → recovered → parse → build) çalıştırır ve sayfayı GitHub Pages'e yayımlar. İndirilen PDF'ler Actions önbelleğinde saklanır; her gece yalnızca yeni kararlar indirilir.
+
+İlk kurulum (bir kez):
+
+1. GitHub'da boş bir depo açın ve bu depoyu oraya gönderin.
+2. Depo ayarlarında **Settings → Pages → Build and deployment → Source** alanını **GitHub Actions** yapın.
+3. **Actions** sekmesinden "Sayfayı güncelle ve yayımla" iş akışını çalıştırın. İlk çalıştırma bütün PDF'leri indirdiği için birkaç dakika sürer.
+
 ## Klasörler
 
 | Yol | İçerik | Depoda mı |
